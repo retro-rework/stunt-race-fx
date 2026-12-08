@@ -31,7 +31,6 @@ Le jeu d'origine affiche une dizaine d'images par seconde en course. Cette versi
 Les empreintes sont reprises dans [CHECKSUMS.sha256](CHECKSUMS.sha256).
 
 ### Bugs connus
-- Sur la dernière course du jeu, de fines lignes horizontales blanches apparaissent parfois.
 - La flèche « extra time » de fin de course et le récapitulatif de fin de championnat peuvent clignoter.
 
 ---
@@ -59,7 +58,6 @@ The original game shows about 10 frames per second in races. This version shows 
 2. **Update the SD card**: set aside the 4 original files of the `/sd2snes` folder, then copy the package's `SD` folder to the root of the card.
 
 ### Known bugs
-- On the last race of the game, thin white horizontal lines sometimes appear.
 - The end-of-race "extra time" arrow and the end-of-championship recap may flicker.
 
 ---
